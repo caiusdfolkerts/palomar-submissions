@@ -4,7 +4,7 @@ Lean formalization of Caius Folkerts’ paper, using Lean 4.35.0 and the mathlib
 
 `Papers.Nonrational.Fifteen.theoremOne` constructs a full-dimensional convex polytope in real four-space with exactly fifteen extreme vertices. For every subfield K of the reals, an isomorphic face lattice has a realization with vertex coordinates in K precisely when √5 belongs to K. The separate theorem `not_rationallyRealizable` rules out rational coordinates.
 
-See the Palomar registry entry [PALOMAR-2026-11-26-000039 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000039&version=1).
+See the Palomar registry entry [PALOMAR-2026-11-26-000039 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000039&version=1). The entry checks `explicitFifteenVertexField`, the explicit fifteen-vertex construction and its realization-field criterion from Theorem 1.1. In particular, the face lattice has no rational realization.
 
 ## Build
 
